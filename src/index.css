@@ -1,0 +1,24 @@
+/* Reset e impostazioni globali */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: Inter, sans-serif;
+  color: #25423D;
+  background: #F5F1E8;
+
+  --bg: #F5F1E8;
+  --surface: #DDE8D9;
+  --text: #25423D;
+  --accent: #7FA88F;
+  --accent-warm: #E8C9A0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
