@@ -27,12 +27,14 @@ export function useTimer(initialSeconds = 600, onComplete) {
       setRemaining(left);
 
       if (left === 0) {
+        clearInterval(id);
         setIsRunning(false);
         onCompleteRef.current?.();
       }
     }, 250);
 
     return () => clearInterval(id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isRunning]);
 
   const start = useCallback(() => {
