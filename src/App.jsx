@@ -1,16 +1,21 @@
-import { useMeditation } from "./context/MeditationContext";
+import { Routes, Route } from "react-router-dom";
+
+import Navbar from "./components/Navbar";
+import Home from "./pages/Home";
+import Meditate from "./pages/Meditate";
+import Learn from "./pages/Learn";
+import NotFound from "./pages/NotFound";
 
 export default function App() {
-  const { timer } = useMeditation();
-
   return (
-    <div>
-      <p>Secondi rimasti: {timer.remaining}</p>
-      <p>In esecuzione: {String(timer.isRunning)}</p>
-      <button onClick={timer.start}>Avvia</button>
-      <button onClick={timer.pause}>Pausa</button>
-      <button onClick={timer.reset}>Reset</button>
-      <button onClick={() => timer.changeDuration(5)}>Prova 5 secondi</button>
-    </div>
+    <>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/meditate" element={<Meditate />} />
+        <Route path="/learn" element={<Learn />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </>
   );
 }
