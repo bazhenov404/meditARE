@@ -4,7 +4,7 @@ export default function Meditate() {
   const { timer } = useMeditation();
 
   return (
-    <main>
+    <main className="page">
       <h1>Medita</h1>
       <p>Secondi rimasti: {timer.remaining}</p>
       <p>In esecuzione: {String(timer.isRunning)}</p>
