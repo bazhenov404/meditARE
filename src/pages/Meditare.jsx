@@ -2,14 +2,14 @@ import TimerRing from "../components/TimerRing";
 import { useMeditation } from "../context/MeditationContext";
 
 export default function Meditate() {
-  const { timer } = useMeditation();
+  const { timer, startSession } = useMeditation();
   const { isRunning, remaining, duration } = timer;
 
   const isFinished = remaining === 0;
   const isPaused = !isRunning && !isFinished && remaining < duration;
 
   let label = "Avvia";
-  let action = timer.start;
+  let action = startSession;
 
   if (isRunning) {
     label = "Pausa";
