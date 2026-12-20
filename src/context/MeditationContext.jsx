@@ -11,7 +11,7 @@ export function MeditationProvider({ children }) {
 
   // Preparazione degli elementi audio
   useEffect(() => {
-    bellRef.current = new Audio(`${base}sounds/bell.mp3`);
+    bellRef.current = new Audio(`${base}public/sounds/final_bell.mp3`);
     ambientRef.current = new Audio();
     ambientRef.current.loop = true;
 
@@ -48,7 +48,7 @@ export function MeditationProvider({ children }) {
     }
 
     if (!audio.src.endsWith(`${sound}.mp3`)) {
-      audio.src = `${base}sounds/${sound}.mp3`;
+      audio.src = `${base}public/sounds/${sound}.mp3`;
     }
 
     audio.play().catch(() => {});
