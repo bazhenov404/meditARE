@@ -1,7 +1,10 @@
 import TimerRing from "../components/TimerRing";
+import PresetPicker from "../components/PresetPicker";
+import SoundPicker from "../components/SoundPicker";
+import VolumeSlider from "../components/VolumeSlider";
 import { useMeditation } from "../context/MeditationContext";
 
-export default function Meditate() {
+export default function Meditare() {
   const { timer, startSession } = useMeditation();
   const { isRunning, remaining, duration } = timer;
 
@@ -22,23 +25,26 @@ export default function Meditate() {
   }
 
   return (
-    <main className="page">
+    <main className="page meditate">
       <h1 className="sr-only">Medita</h1>
 
-      <TimerRing />
+      <section className="meditate__timer" aria-label="Timer">
+        <TimerRing />
+        <div className="controls">
+          <button className="btn btn--primary" onClick={action}>
+            {label}
+          </button>
+          <button className="btn btn--outline" onClick={timer.reset}>
+            Reset
+          </button>
+        </div>
+      </section>
 
-      <div className="controls">
-        <button className="btn btn--primary" onClick={action}>
-          {label}
-        </button>
-        <button className="btn btn--outline" onClick={timer.reset}>
-          Reset
-        </button>
-      </div>
-
-      <button className="btn btn--outline" onClick={() => timer.changeDuration(5)}>
-        Prova 5 secondi
-      </button>
+      <section className="settings" aria-label="Impostazioni">
+        <PresetPicker />
+        <SoundPicker />
+        <VolumeSlider />
+      </section>
     </main>
   );
 }

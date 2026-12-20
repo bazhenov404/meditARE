@@ -6,26 +6,27 @@
 
 :root {
   font-family: Inter, system-ui, sans-serif;
-  color: #25423D;
+  color: #25423d;
 
-  --bg: #F5F1E8;
-  --surface: #DDE8D9;
-  --text: #25423D;
-  --accent: #7FA88F;
-  --accent-warm: #E8C9A0;
-  --hill-1: #D3E1CE;
-  --hill-2: #B9D0B3;
-  --hill-3: #A8C3A0;
+  --bg: #f5f1e8;
+  --surface: #dde8d9;
+  --text: #25423d;
+  --accent: #7fa88f;
+  --accent-warm: #e8c9a0;
+  --hill-1: #d3e1ce;
+  --hill-2: #b9d0b3;
+  --hill-3: #a8c3a0;
 }
 
 body {
   min-width: 320px;
   min-height: 100vh;
-  background: linear-gradient(180deg, #E4EDDE 0%, var(--bg) 60%);
+  background: linear-gradient(180deg, #e4edde 0%, var(--bg) 60%);
   background-color: var(--bg);
 }
 
-h1, h2 {
+h1,
+h2 {
   font-family: Lora, Georgia, serif;
   font-weight: 600;
 }
@@ -152,7 +153,11 @@ button {
   position: absolute;
   inset: 13.75%;
   border-radius: 50%;
-  background: radial-gradient(circle at 50% 40%, var(--accent-warm) 0%, var(--hill-3) 70%);
+  background: radial-gradient(
+    circle at 50% 40%,
+    var(--accent-warm) 0%,
+    var(--hill-3) 70%
+  );
   animation: breathe 9s ease-in-out infinite;
   animation-play-state: paused;
   opacity: 0.8;
@@ -163,8 +168,15 @@ button {
 }
 
 @keyframes breathe {
-  0%, 100% { transform: scale(0.78); opacity: 0.55; }
-  50%      { transform: scale(1);    opacity: 0.95; }
+  0%,
+  100% {
+    transform: scale(0.78);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 0.95;
+  }
 }
 
 .timer__text {
@@ -230,7 +242,6 @@ button {
   align-items: center;
   gap: 24px;
 }
-
 
 /* Card delle impostazioni */
 .settings {
@@ -389,5 +400,3 @@ button {
     transition: none !important;
   }
 }
-
-
