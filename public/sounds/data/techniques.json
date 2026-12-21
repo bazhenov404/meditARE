@@ -1,0 +1,87 @@
+{
+  "intro": {
+    "title": "Che cos'è la meditazione",
+    "text": "La meditazione è un insieme di pratiche che allenano l'attenzione: ci si ferma, si porta la mente su un punto (il respiro, il corpo, un suono) e, quando si divaga, si torna con gentilezza. Non serve svuotare la mente né avere esperienza: bastano pochi minuti e un posto tranquillo."
+  },
+  "benefits": [
+    {
+      "id": "calma",
+      "title": "Più calma",
+      "text": "Fermarsi per qualche minuto aiuta molte persone a rilassarsi e a staccare dal ritmo della giornata."
+    },
+    {
+      "id": "attenzione",
+      "title": "Attenzione",
+      "text": "Tornare più volte al respiro allena la concentrazione, come un esercizio per la mente."
+    },
+    {
+      "id": "consapevolezza",
+      "title": "Consapevolezza",
+      "text": "Osservare pensieri ed emozioni senza giudicarli può aiutare a reagire con meno impulsività."
+    },
+    {
+      "id": "riposo",
+      "title": "Riposo",
+      "text": "Una pratica serale può aiutare a rallentare prima di dormire."
+    }
+  ],
+  "techniques": [
+    {
+      "id": "respiro",
+      "title": "Meditazione sul respiro",
+      "level": "Principiante",
+      "duration": 10,
+      "description": "Porta l'attenzione sul respiro, senza cercare di cambiarlo.",
+      "image": null,
+      "steps": [
+        "Siediti comodo, con la schiena dritta ma non rigida.",
+        "Chiudi gli occhi o abbassa lo sguardo.",
+        "Senti l'aria che entra e che esce, dalle narici o dalla pancia.",
+        "Quando la mente si distrae, nota il pensiero e torna al respiro."
+      ]
+    },
+    {
+      "id": "body-scan",
+      "title": "Body scan",
+      "level": "Principiante",
+      "duration": 15,
+      "description": "Percorri il corpo con l'attenzione, dai piedi alla testa.",
+      "image": null,
+      "steps": [
+        "Sdraiati o siediti in una posizione comoda.",
+        "Porta l'attenzione ai piedi e nota le sensazioni, senza giudicarle.",
+        "Sali lentamente: gambe, pancia, schiena, mani, spalle, viso.",
+        "Se trovi una tensione, respirala con calma e poi prosegui."
+      ]
+    },
+    {
+      "id": "camminata",
+      "title": "Camminata consapevole",
+      "level": "Principiante",
+      "duration": 10,
+      "description": "Trasforma una passeggiata lenta in un esercizio di attenzione.",
+      "image": null,
+      "steps": [
+        "Scegli un tratto di 10-15 passi, in casa o all'aperto.",
+        "Cammina lentamente, sentendo il contatto di ogni piede con il suolo.",
+        "In fondo al tratto fermati, respira, gira e riparti.",
+        "Quando la mente vaga, torna alla sensazione dei piedi."
+      ]
+    },
+    {
+      "id": "suoni",
+      "title": "Ascolto dei suoni",
+      "level": "Principiante",
+      "duration": 5,
+      "description": "Ascolta ciò che ti circonda, senza dare un nome ai suoni.",
+      "image": null,
+      "steps": [
+        "Siediti comodo e chiudi gli occhi.",
+        "Scegli un suono di sottofondo, come la pioggia o la foresta.",
+        "Ascolta com'è: alto o basso, vicino o lontano, continuo o a ondate.",
+        "Se ti accorgi di pensare, torna ad ascoltare."
+      ]
+    }
+  ],
+  "note": "La meditazione è una pratica di benessere e non sostituisce cure mediche. Se stai attraversando un momento difficile, parlane con un professionista."
+}
