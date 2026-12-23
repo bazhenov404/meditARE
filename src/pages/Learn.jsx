@@ -15,7 +15,21 @@ export default function Learn() {
         signal: controller.signal,
       })
       .then((response) => {
-        setData(response.data);
+        const content = response.data;
+
+        const isValid =
+          content &&
+          typeof content === "object" &&
+          content.intro &&
+          Array.isArray(content.benefits) &&
+          Array.isArray(content.techniques);
+
+        if (!isValid) {
+          setStatus("error");
+          return;
+        }
+
+        setData(content);
         setStatus("success");
       })
       .catch((error) => {
