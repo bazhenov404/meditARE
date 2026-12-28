@@ -9,11 +9,10 @@ export default function Learn() {
 
   useEffect(() => {
     const controller = new AbortController();
+    const url = `${import.meta.env.BASE_URL}data/techniques.json`;
 
     axios
-      .get(`${import.meta.env.BASE_URL}data/techniques.json`, {
-        signal: controller.signal,
-      })
+      .get(url, { signal: controller.signal })
       .then((response) => {
         const content = response.data;
 
@@ -25,6 +24,7 @@ export default function Learn() {
           Array.isArray(content.techniques);
 
         if (!isValid) {
+          console.warn("DIAGNOSI: contenuto non valido da", url, "→", typeof content, content);
           setStatus("error");
           return;
         }
@@ -34,6 +34,7 @@ export default function Learn() {
       })
       .catch((error) => {
         if (axios.isCancel(error)) return;
+        console.error("DIAGNOSI: richiesta fallita per", url, "→", error);
         setStatus("error");
       });
 
