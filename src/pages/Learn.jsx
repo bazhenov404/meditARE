@@ -9,10 +9,11 @@ export default function Learn() {
 
   useEffect(() => {
     const controller = new AbortController();
-    const url = `${import.meta.env.BASE_URL}data/techniques.json`;
 
     axios
-      .get(url, { signal: controller.signal })
+      .get(`${import.meta.env.BASE_URL}data/techniques.json`, {
+        signal: controller.signal,
+      })
       .then((response) => {
         const content = response.data;
 
@@ -24,7 +25,6 @@ export default function Learn() {
           Array.isArray(content.techniques);
 
         if (!isValid) {
-          console.warn("DIAGNOSI: contenuto non valido da", url, "→", typeof content, content);
           setStatus("error");
           return;
         }
@@ -34,7 +34,6 @@ export default function Learn() {
       })
       .catch((error) => {
         if (axios.isCancel(error)) return;
-        console.error("DIAGNOSI: richiesta fallita per", url, "→", error);
         setStatus("error");
       });
 
@@ -59,7 +58,9 @@ export default function Learn() {
     return (
       <main className="page">
         <h1>Impara</h1>
-        <p role="alert">Non riesco a caricare i contenuti. Controlla la connessione e riprova.</p>
+        <p role="alert">
+          Non riesco a caricare i contenuti. Controlla la connessione e riprova.
+        </p>
         <button type="button" className="btn btn--primary" onClick={handleRetry}>
           Riprova
         </button>
@@ -69,28 +70,36 @@ export default function Learn() {
 
   return (
     <main className="page learn">
-      <h1>Impara</h1>
+      <header className="learn__header">
+        <p className="eyebrow">Impara</p>
+        <h1 className="learn__title">{data.intro.title}</h1>
+        <p className="learn__lead">{data.intro.text}</p>
+      </header>
 
-      <section className="learn__intro">
-        <h2>{data.intro.title}</h2>
-        <p>{data.intro.text}</p>
-      </section>
-
-      <section aria-labelledby="benefits-title">
-        <h2 id="benefits-title">Perché meditare</h2>
-        <div className="learn__grid learn__grid--benefits">
-          {data.benefits.map((benefit) => (
-            <article key={benefit.id} className="benefit">
-              <h3>{benefit.title}</h3>
-              <p>{benefit.text}</p>
-            </article>
+      <section className="learn__section" aria-labelledby="benefits-title">
+        <h2 id="benefits-title" className="eyebrow">
+          Perché meditare
+        </h2>
+        <ol className="benefits">
+          {data.benefits.map((benefit, index) => (
+            <li key={benefit.id} className="benefit">
+              <span className="benefit__n" aria-hidden="true">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <div>
+                <h3>{benefit.title}</h3>
+                <p>{benefit.text}</p>
+              </div>
+            </li>
           ))}
-        </div>
+        </ol>
       </section>
 
-      <section aria-labelledby="techniques-title">
-        <h2 id="techniques-title">Tecniche da provare</h2>
-        <div className="learn__grid">
+      <section className="learn__section" aria-labelledby="techniques-title">
+        <h2 id="techniques-title" className="eyebrow">
+          Tecniche da provare
+        </h2>
+        <div className="techniques">
           {data.techniques.map((technique) => (
             <TechniqueCard key={technique.id} technique={technique} />
           ))}

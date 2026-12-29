@@ -24,8 +24,10 @@ export default function Home() {
     <main className="page home">
       <section className="hero">
         <div className="hero__text">
-          <h1 className="hero__title">Fermati un momento. Respira.</h1>
-          <p className="hero__lead">
+          <h1 className="home-hero__title">
+            Fermati un momento. <em>Respira.</em>
+          </h1>
+          <p className="home-hero__lead">
             Scegli quanto tempo hai, un suono che ti piace, e lascia che il
             timer faccia il resto.
           </p>

@@ -11,25 +11,20 @@ export default function TechniqueCard({ technique }) {
   }
 
   return (
-    <article className="card">
-      <div className="card__media">
-        {technique.image && (
-          <img
-            src={`${import.meta.env.BASE_URL}${technique.image}`}
-            alt=""
-            loading="lazy"
-          />
-        )}
+    <article className="technique">
+      <div className="technique__meta">
+        <span className="technique__time">
+          {technique.duration}
+          <small>min</small>
+        </span>
+        <span className="eyebrow">{technique.level}</span>
       </div>
 
-      <div className="card__body">
-        <h3 className="card__title">{technique.title}</h3>
-        <p className="card__meta">
-          {technique.level} · {technique.duration} min
-        </p>
+      <div className="technique__body">
+        <h3 className="technique__title">{technique.title}</h3>
         <p>{technique.description}</p>
 
-        <details className="card__steps">
+        <details className="technique__steps">
           <summary>Come si fa</summary>
           <ol>
             {technique.steps.map((step) => (
@@ -38,7 +33,7 @@ export default function TechniqueCard({ technique }) {
           </ol>
         </details>
 
-        <button type="button" className="btn btn--primary" onClick={handleTry}>
+        <button type="button" className="btn btn--outline" onClick={handleTry}>
           Prova per {technique.duration} min
         </button>
       </div>
