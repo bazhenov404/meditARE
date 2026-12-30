@@ -154,17 +154,17 @@ button {
 
 /*Pulsanti*/
 .btn {
-  min-height: 52px;
-  padding: 0 1.75rem;
+  min-height: 46px;
+  padding: 0 1.5rem;
   border-radius: 999px;
   border: 2px solid var(--text);
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
 }
 
 .btn--primary {
-  min-width: 150px;
+  min-width: 130px;
   background: var(--text);
   color: var(--bg);
 }
@@ -182,9 +182,9 @@ button {
 }
 
 .btn--large {
-  min-height: 60px;
+  min-height: 52px;
   padding: 0 2.75rem;
-  font-size: 1.1rem;
+  font-size: 1rem;
 }
 
 /*Timer */
@@ -314,13 +314,13 @@ button {
 }
 
 .chip {
-  min-height: 44px;
-  padding: 0 1.1rem;
+  min-height: 40px;
+  padding: 0 1rem;
   border-radius: 999px;
   border: 2px solid var(--text);
   background: transparent;
   color: var(--text);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
 }
@@ -354,8 +354,8 @@ button {
 }
 
 .custom .btn {
-  min-height: 44px;
-  padding: 0 1.25rem;
+  min-height: 40px;
+  padding: 0 1.1rem;
 }
 
 .error {
@@ -654,13 +654,13 @@ button {
 }
 
 .quiet {
-  min-height: 44px;
-  padding: 0 1.25rem;
+  min-height: 40px;
+  padding: 0 1.1rem;
   border: 0;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.55);
   color: var(--text);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
 }
