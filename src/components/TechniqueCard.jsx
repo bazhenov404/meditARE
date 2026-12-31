@@ -7,7 +7,7 @@ export default function TechniqueCard({ technique }) {
 
   function handleTry() {
     timer.changeDuration(technique.duration * 60);
-    navigate("/meditate");
+    navigate("/meditare");
   }
 
   return (
